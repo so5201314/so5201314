@@ -1,16 +1,31 @@
-## Hi there 👋
+# SO5201314
 
-<!--
-**so5201314/so5201314** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Embedded Software · Engineering Workflows · Game Development**
 
-Here are some ideas to get you started:
+I work on embedded firmware, MCU display systems, power management, reusable engineering workflows, and independent game projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Interests
+
+- Embedded C / C++
+- MCU Firmware & Hardware Debugging
+- Power Management & USB-C
+- TFT Display & GUI Systems
+- ESP32 / FreeRTOS
+- Engineering Automation & AI-assisted Development
+
+## Selected Public Repositories
+
+| Repository | Description |
+|---|---|
+| [algorithm-lab](https://github.com/so5201314/algorithm-lab) | C++ algorithms, data structures and math practice |
+| [project-survivor-audio-site](https://github.com/so5201314/project-survivor-audio-site) | Game music and combat sound audition library |
+| [lvgl](https://github.com/so5201314/lvgl) | Fork of the upstream LVGL graphics library |
+
+## Engineering Approach
+
+- Preserve reproducible source and build baselines.
+- Separate implementation, compilation and hardware validation.
+- Turn verified engineering experience into reusable workflows.
+- Keep project documentation and source code independently traceable.
+
+Most product-specific engineering projects and reusable workflows are maintained in private repositories.
